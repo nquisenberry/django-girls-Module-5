@@ -32,3 +32,11 @@ p {
     color: #828282;
     font-size: 14px;
 }
+
+.new-post {
+    float: right;
+    color: white;
+    font-size: 30px;
+    margin-right: 20px;
+    text-decoration: none;
+}
