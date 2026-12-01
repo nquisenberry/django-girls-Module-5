@@ -40,3 +40,9 @@ p {
     margin-right: 20px;
     text-decoration: none;
 }
+
+.author {
+    color: #828282;
+    font-size: 14px;
+    font-style: italic;
+}
