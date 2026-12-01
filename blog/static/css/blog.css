@@ -1,5 +1,5 @@
 .page-header {
-    background-color: #0564fcc3;
+    background-color: #FCA205;
     margin-top: 0;
     padding: 20px 20px 20px 40px;
 }
@@ -11,4 +11,16 @@
     color: #ffffff;
     font-size: 36pt;
     text-decoration: none;
+}
+
+.content {
+    margin-left: 40px;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+p {
+    font-size: 18px;
 }
